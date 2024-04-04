@@ -1,3 +1,9 @@
+## Sobre o protótipo
+O protótipo é uma aplicação informativa feita com o Flutter sobre o jogo Tapper. Na aplicação terão:
+* Imagens do jogo com seus cenários e personagens variados;
+* Informações sobre o jogo, como sinopse e descrição completa;
+* Informações da gameplay, como mecânicas e controles. 
+
 A seguir vão ter imagens do protótipo junto da explicação dos widgets da aplicação Flutter que serão utilizados.
 
 ## Telas do protótipo
@@ -13,7 +19,7 @@ O widget Text é usado para explicar sobre o jogo, as imagens e etc.
 3 - Image <br>
 O Image é o widget usado para as imagens do jogo.
 
-## Caminho das telas
+## Mapa de navegação
 ![Caminho das telas do protótipo do aplicativo](https://github.com/yuritelis/PrototipoMobile/blob/main/img/caminho%20das%20telas.png)
 
 ### Explicação
