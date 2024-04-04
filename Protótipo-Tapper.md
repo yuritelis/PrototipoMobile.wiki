@@ -11,19 +11,20 @@ O AppBar é o widget usado para a mudança de telas e existe em todas as telas d
 O widget Text é usado para explicar sobre o jogo, as imagens e etc.
 <br>
 3 - Image <br>
-O Image é o widget usado para as imagens.
+O Image é o widget usado para as imagens do jogo.
 
 ## Caminho das telas
 ![Caminho das telas do protótipo do aplicativo](https://github.com/yuritelis/PrototipoMobile/blob/main/img/caminho%20das%20telas.png)
 
 ### Explicação
 1 - Tela inicial <br>
-A tela inicial do aplicativo
+A tela inicial do aplicativo conta com a sinopse de Tapper e a foto da capa do jogo. Nesta tela tem o widget AppBar com o Menu e um Text com o título da tela, um widget Image e um widget Text.
 <br>
 2 - Sobre o jogo <br>
-
+A tela possui um widget AppBar com um ícone de voltar para a tela inicial e um Text com o título da tela, um widget Image com captura de tela do jogo e um widget Text com as informações sobre o jogo, como personagens, fases e etc.
 <br>
 3 - Gameplay <br>
-
+A tela de gameplay possui um widget AppBar com um ícone de voltar para a tela inicial e um Text com o título da tela, um widget Image com captura de tela do jogo e um widget Text com os controles e descrição de como funciona a gameplay do jogo.
 <br>
 4 - Imagens do jogo <br>
+A tela de imagens do jogo conta com capturas de tela do jogo. Esta tela possui um widget AppBar com um ícone de voltar para a tela inicial e um Text com o título da tela, um widget Image com captura de tela do jogo e um widget Text descrevendo cada Image.
