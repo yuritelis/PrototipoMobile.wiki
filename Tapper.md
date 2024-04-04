@@ -1,1 +1,0 @@
-Este projeto é um protótipo de um aplicativo informativo sobre o jogo Tapper de 1984.
