@@ -23,5 +23,5 @@ Captura de tela de uma fase de Tapper na versão do Arcade.
 ![Sprites do personagem do jogador](https://github.com/yuritelis/PrototipoMobile/blob/main/img/tapper%20sprite.jpg) <br>
 Sprites do personagem do jogador.
 
-![Sprites dos NPCs](https://github.com/yuritelis/PrototipoMobile/blob/main/img/npcs%20sprite.jpg)
+![Sprites dos NPCs](https://github.com/yuritelis/PrototipoMobile/blob/main/img/npcs%20sprite.jpg) <br>
 Sprites dos NPCs (personagens não jogáveis).
